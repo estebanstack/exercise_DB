@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="exercise relationships" id="DDF05D92-C5B5-E651-E432-2E141FCC7A75" version="3.5">
+<createdBy>Esteban Castro</createdBy>
+<createdTime>2025-08-27 00:31:59 UTC</createdTime>
+<ownerDesignName>exercise relationships</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>DDF05D92-C5B5-E651-E432-2E141FCC7A75</designId>
+</OSDM_Design>
